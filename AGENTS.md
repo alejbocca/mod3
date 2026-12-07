@@ -1,7 +1,7 @@
 ## Available Research Tools
 
 - Context7 MCP tools available: resolve library ID before querying docs
-- Mintlify Index available for publisher-maintained technical documentation
+- Mintlify Index NOT available — fall back to official web documentation
 - Web search available for current information outside documentation indexes
 
 # AGENTS.md — Coding Bootcamps ESPOL
@@ -74,6 +74,12 @@ docs.search          query                                  → search ./docs fo
 | builder | Implements the plan, writes files |
 | reviewer | Verifies acceptance criteria, approves or blocks |
 
+## Code quality guidance
+
+For implementation tasks, the lead asks the builder and reviewer to check whether the `engineering-code-review` skill is available. When available, read and apply it in the role's scope, following the project's instructions and conventions. If unavailable, recommend the skill name and its source once per task without blocking work or installing it automatically: https://github.com/agentara/skills/tree/main/skills/engineering/engineering-code-review.
+
+The builder evaluates the changed code for clear names, understandable conditions and flow, unnecessary nesting, mixed responsibilities, speculative abstractions, duplicated rules, and hidden effects. Make only in-scope improvements that preserve behavior; no change is required when the code is already clear. The reviewer checks concrete findings against requirements and evidence, and does not block solely on personal style preferences.
+
 ## What to read
 
 ```
@@ -82,4 +88,4 @@ If implementing: ./docs/
 If orchestrating: Agent definition files in your provider's agents directory
 ```
 
-<!-- ahk:generated f6135bf4d2db4d910a6135c6cfb0c55eb18e5d8da15b9d26e72728e1fa9fef19 -->
+<!-- ahk:generated 23d75f5e71fb256b91b59cd8bc3e416f9618fabe60a8f0850b17c8fd1716b931 -->

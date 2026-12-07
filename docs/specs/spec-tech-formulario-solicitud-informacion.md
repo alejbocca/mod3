@@ -3,9 +3,9 @@ slug: "spec-tech-formulario-solicitud-informacion"
 title: "Especificación técnica — Formulario de solicitud de información"
 description: "Diseño técnico del formulario: schema Zod, Mantine Form con schemaResolver, envío simulado, mutación silenciosa del correo y límites de evidencia."
 spec_kind: spec-tech
-status: approved
+status: needs-reconciliation
 created_at: "2026-11-13T21:15:50.791Z"
-last_updated: "2026-11-13T21:19:56.726Z"
+last_updated: "2026-12-04T20:37:34.312Z"
 source_spec: spec-formulario-solicitud-informacion
 ---
 # Especificación técnica — Formulario de solicitud de información

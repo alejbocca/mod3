@@ -36,11 +36,11 @@ Esta especificación cubre:
 
 Quedan fuera de esta especificación:
 
-- Todo lo relativo al formulario: campos, validación, envío simulado, toast, limpieza y correo de Resend. Se especifica en `spec-formulario-solicitud-informacion`.
-- La autenticación, el inicio de sesión y los roles.
+- Todo lo relativo al formulario: campos, validación, guardado de la solicitud, toast, limpieza y correo de Resend. Se especifica en `spec-formulario-solicitud-informacion`.
+- La autenticación, el inicio de sesión y los roles dentro de la landing: el acceso de ventas pertenece a `spec-ventas-lista-solicitudes` (D2, 2026-12-04).
 - La administración de programas: la lista es fija y no existe pantalla de administración.
 - La publicación de precios, duración o fechas de cohorte mientras no estén confirmadas.
-- La bandeja de asesoras, las métricas en vivo y el aviso por WhatsApp.
+- Las métricas en vivo y el aviso por WhatsApp. La lista de ventas pasa a `spec-ventas-lista-solicitudes` (D3, 2026-12-04).
 - Cualquier promesa de empleabilidad, resultados o condiciones de admisión.
 
 ### Procesos
@@ -133,7 +133,7 @@ Quedan fuera de esta especificación:
 | Beneficios institucionales | Sección de beneficios. | Sitio oficial; cifras citadas como declaración de la institución con su fuente. | No |
 | Textos de los CTA | Hero, tarjetas y cierre. | Decisión de producto (ver reglas RN-L07 y RN-L08). | No |
 
-La landing no pide, no muestra ni conserva datos personales. Los únicos datos personales del producto se capturan en la página del formulario y no se persisten.
+La landing no pide, no muestra ni conserva datos personales. Los únicos datos personales del producto se capturan en la página del formulario; desde D1 (2026-12-04) se guardan con la solicitud y los ve ventas.
 
 ### Validaciones y mensajes
 
@@ -193,8 +193,8 @@ La landing no tiene formularios propios ni campos que validar; por lo tanto no m
 Todas confirmadas por la estudiante el 2026-11-12.
 
 1. El PDF "Desarrollo de una Landing Page y Formulario de Inscripción para Coding Bootcamps ESPOL" es la fuente de verdad del producto.
-2. El producto son dos páginas: landing y página de formulario.
-3. Los casos B (bandeja de asesora) y C (métricas en vivo) quedan fuera del alcance de la v1.
+2. El producto son dos páginas: landing y página de formulario. **Superada por 2026-12-04:** son tres pantallas, con acceso/lista de ventas.
+3. Los casos B (bandeja de asesora) y C (métricas en vivo) quedan fuera del alcance de la v1. **Superada en parte por D3 (2026-12-04):** B vuelve de forma reducida como `uc-asesora-atiende-solicitud-lista`; C sigue fuera.
 4. La lista de programas es fija, con tres programas y sin pantalla de administración; las etiquetas visibles son las del PDF.
 5. El contenido académico proviene de https://bootcamps.espol.edu.ec/ y no se inventa; los nombres oficiales son "Full Stack Development + Applied AI Tools", "Data Science + Applied AI Tools" y "Business Data Analytics + Applied AI Tools".
 6. El CTA del hero, los tres botones de las tarjetas de programa y el CTA final —cinco puntos de entrada— llevan a la misma página del formulario.

@@ -26,3 +26,9 @@ dist-ssr
 .harness/harness.db
 .harness/harness.db-shm
 .harness/harness.db-wal
+
+agent-harness-kit.config.json
+skills-state.json
+notifications-hooks-opencode.json
+storage-state.json
+.mcp.json

@@ -7,8 +7,8 @@
 | Campo | Valor |
 |---|---|
 | Nombre del producto | Coding Bootcamps ESPOL — plataforma de promoción y solicitud de información |
-| Autoría | [COMPLETAR: nombre completo de la estudiante o "individual"] |
-| Cohorte | [COMPLETAR: cohorte del aula virtual] |
+| Autoría | Alejandra Bocca (trabajo individual) |
+| Cohorte | CB PFSD4 VI Cohorte Frontend React |
 | Fecha del documento | 2026-11-12 |
 | Versión | 1.0-reconstruida |
 | Identificación | Fase 1 · Definición funcional |
@@ -164,9 +164,9 @@ Archivo: `docs/use-cases/uc-metricas-captacion-vivo.md`
 
 | Pregunta | Caso afectado |
 |---|---|
-| ¿Qué programas estarán disponibles al inicio? `[COMPLETAR: lista definitiva de programas de la versión inicial]` | A, B, C |
-| ¿El texto de consentimiento y la Política de Privacidad tienen revisión legal? `[COMPLETAR: revisión legal del texto de consentimiento LOPDP]` | A |
-| ¿Cuál es el correo de contacto para ejercer los derechos LOPDP? `[COMPLETAR: correo de contacto para ejercer los derechos LOPDP]` | A |
+| ¿Qué programas estarán disponibles al inicio? *Pendiente: lista definitiva de programas de la versión inicial.* | A, B, C |
+| ¿El texto de consentimiento y la Política de Privacidad tienen revisión legal? *Pendiente: revisión legal del texto de consentimiento LOPDP.* | A |
+| ¿Cuál es el correo de contacto para ejercer los derechos LOPDP? *Pendiente: correo de contacto para ejercer los derechos LOPDP.* | A |
 | ¿Hay un tiempo máximo de atención o escalamiento además del recordatorio de 24 horas? | B |
 | ¿Qué se registra si el interesado no responde? | B |
 | ¿Los recordatorios se repiten cada 24 horas sin límite o se detienen tras varios intentos? | B |
@@ -174,56 +174,60 @@ Archivo: `docs/use-cases/uc-metricas-captacion-vivo.md`
 
 ## 9. Decisiones propias y uso de IA
 
-Esta sección se escribe solo con lo registrado en `docs/proceso.md`. No se añade nada que no conste allí.
+*Redactada por Alejandra Bocca el 2026-12-02 con sus propias respuestas. Describe la Fase 1 tal como se definió; los cambios posteriores están en `fase-02.md`.*
 
-**Agente y comprobación**
+**Agente y comprobación de AHK**
 
-- Se trabajó con el agente opencode sobre el harness AHK 3.0.0.
-- La versión se comprobó con `ahk --version`, que devolvió `3.0.0`.
+Usé OpenCode y comprobé la versión con `ahk --version`, que devolvió 3.0.0. Este documento lo terminé el 2026-12-02 con Claude Code y AHK 3.7.0, con autorización del docente.
 
-**Decisiones propias de la estudiante registradas**
+**Decisiones que tomé y por qué**
 
-1. Separar la idea inicial en tres casos de uso independientes (2026-11-05).
-2. Definir el formulario con ocho campos (2026-11-05).
-3. Exigir el consentimiento LOPDP en una casilla no premarcada (2026-11-06).
-4. Interpretar "aplicar" como solicitar información (2026-11-06).
-5. Usar una lista fija de programas, sin pantalla de administración (2026-11-06).
+- Excluí la postulación formal con carga de documentos, porque quiero facilitar la solicitud de información para que sea rápida y accesible.
+- La confirmación por correo y en pantalla al interesado es importante porque es una manera de hacer un primer contacto y comenzar el seguimiento.
+- Sin WhatsApp al interesado, porque luego una asesora se comunicará por ese medio; así comenzamos una conversación con un humano.
+- El consentimiento debe ser obligatorio porque tratamos con datos y es importante tener ese consentimiento.
 
-**Propuesta del agente que la estudiante modificó**
+**Propuesta del agente o alternativa evaluada**
 
-El agente proponía que el caso A enviara copia al bootcamp. La estudiante decidió que hubiera un solo aviso interno, el del caso B, y que el caso A dejara de enviar esa copia.
+No hubo una propuesta del agente que yo rechazara. La copia del correo al bootcamp era parte de mi idea inicial. En la Fase 1 evalué dos alternativas: enviar copia del correo de confirmación al bootcamp desde el caso A, o dejar un solo aviso interno desde el caso B, por correo y WhatsApp al equipo de ventas. Elegí la segunda; no registré el motivo en ese momento. Revisándolo hoy, creo que el correo de confirmación sí debe llegar también al bootcamp como un aviso para que los asesores puedan estar atentos de un nuevo registro; la notificación solo por correo está bien, y una notificación también al WhatsApp sería redundante.
 
-**Recorrido principal aportado por la estudiante**
+**Recorrido principal**
 
-El interesado tiene unos 30 años, trabaja, llega por redes sociales, por un evento, por recomendación o por un buscador, se dirige a "Solicitar información" y completa el formulario en una sola visita.
+El usuario interesado abre Solicitar información, completa los datos de los 8 campos, y sí, solo el comentario es opcional, el usuario marca la casilla de consentimiento y al terminar el proceso recibe confirmación en pantalla y correo de confirmación. La solicitud queda registrada y disponible para que la asesora la tome desde la bandeja compartida, donde podrá consultar quién entró y qué respondió. Las métricas de las solicitudes recibidas las consulta el supervisor en el panel de métricas.
 
-**Situación alternativa real**
+**Situación alternativa**
 
-La asesora contacta al interesado por WhatsApp y luego por llamada, fuera del sistema, con una demora de uno o varios días.
+Si intenta enviar sin marcar el consentimiento, la solicitud no se envía y aparecerá un mensaje haciendo notar que falta marcar ese campo.
 
 **Lo que sigue sin validar**
 
-- El texto legal del consentimiento LOPDP y el correo de contacto para ejercer derechos.
-- La lista definitiva de programas de la versión inicial.
-- La literalidad de los mensajes de error y la duración del toast: en la Fase 1 no se fijaron.
-- El tiempo máximo de atención y el límite de recordatorios del caso B.
-- La fórmula de la tasa de atención y del rendimiento por asesora del caso C.
+- La lista definitiva de programas.
+- La revisión legal del texto de consentimiento LOPDP.
+
+**Ayuda que recibí de la IA**
+
+Preguntas, ordenar ideas y detectar contradicciones.
 
 ## 10. Fuentes y comprobaciones de esta fase
 
 | Fuente o comprobación | Resultado | Límite |
 |---|---|---|
-| `docs/use-cases/uc-solicitud-informacion-interesado.md` (caso A) | Ficha del interesado, aprobada en la Fase 1 el 2026-11-06. | Su redacción actual corresponde a la Fase 2 (cinco campos); este documento reconstruye la versión de ocho campos. |
+| `docs/use-cases/uc-solicitud-informacion-interesado.md` (caso A) | Ficha del interesado, aprobada en la Fase 1 el 2026-11-06. | Su redacción actual corresponde a la Fase 2 (cinco campos); este documento reconstruye la versión de ocho campos. El 2026-12-02 la estudiante reabrió este caso para el producto vigente (aviso por correo al equipo de ventas); hoy figura como `needs-decision` hasta su nueva aprobación. Ese cambio no altera lo descrito en esta Fase 1. |
 | `docs/use-cases/uc-atencion-solicitud-nueva-asesora.md` (caso B) | Ficha de la asesora con bandeja, aviso y recordatorio de 24 horas. | Hoy figura como `superseded`: quedó fuera del alcance de la v1 en la Fase 2. |
 | `docs/use-cases/uc-metricas-captacion-vivo.md` (caso C) | Ficha del supervisor con panel de métricas en vivo. | Hoy figura como `superseded`: quedó fuera del alcance de la v1 en la Fase 2. |
 | `docs/proceso.md` | Bitácora de decisiones del 2026-11-05 y del 2026-11-06, y registro de la reconstrucción. | Es un registro de trabajo, no una fuente externa. |
 | `ahk --version` | `3.0.0` | Confirma la versión del CLI; no valida el producto. |
 | `node --version` | `v22.22.0` | Toolchain aislado del proyecto. |
 | `pnpm --version` | `11.17.0` | Coincide con la versión exigida. |
+| Plantilla abierta en el navegador | Registrado el 2026-11-05: `http://127.0.0.1:5173` respondió `200`, título `proyecto-bootcamp`, `#root` presente. | Confirma el arranque inicial de React; no prueba funcionalidades del producto. No se re-ejecutó el 2026-12-02. |
 | `ahk doctor` | Agentes y skills OK. | No prueba las decisiones del producto. |
 | `specs.list` por MCP | Devuelve los seis documentos del proyecto en el estado del 2026-11-12: dos casos aprobados, dos casos `superseded` y dos especificaciones `approved`. En la Fase 1 solo existían los tres casos de uso originales. | No valida su contenido. |
 | `specs.validate` | Válido. | Comprueba estructura y enlaces, no la calidad de las decisiones. |
 | `pnpm build` de la plantilla | Registrado el 2026-11-05: `tsc -b` y `vite build` completan y generan `dist/`. | En esta reconstrucción **no se re-ejecutó**. Comprueba el build de la plantilla, no funcionalidades del producto. |
 | `ahk health` | **Falla** por un bug de AHK 3.0.0 en Windows: `dist/cli.js:4408`, `spawn` con `call "<path>"`. | No se declara un pase que no ocurrió. El build de la plantilla consta como registrado el 2026-11-05 y **no se re-ejecutó** en esta reconstrucción. |
+| `ahk --version` (2026-12-02) | `3.7.0`, versión autorizada por el docente para terminar este documento con Claude Code. | Confirma la versión del CLI usada en la retoma; las comprobaciones de la Fase 1 se hicieron con 3.0.0. |
+| `ahk doctor` y `specs.list` por MCP (2026-12-02) | Agentes y skills OK con AHK 3.7.0; `specs.list` responde con los casos y especificaciones del proyecto, sin diagnósticos. | No prueban las decisiones del producto. |
+| Health con `pnpm build` (2026-12-02) | **Pasa** con AHK 3.7.0 (`health.run`, código 0, 2026-12-02T16:16:38Z). | Comprueba el build de la plantilla, no funcionalidades del producto. Los fallos con 3.0.0 se conservan como ocurrieron. |
+| Lectura final del documento | Hecha: la estudiante confirmó el 2026-12-02 que leyó el Markdown completo. | Comprueba títulos, referencias y coherencia con sus decisiones; no prueba funcionalidades del producto. |
 
 <!-- AHK-LEARNING-CHECKPOINT: F1-RECONSTRUCCION reconstruido el 2026-11-12; no sustituye a fase-02.md -->

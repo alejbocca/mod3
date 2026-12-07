@@ -1,5 +1,28 @@
 {
   "notifications": {
     "enabled": false
+  },
+  "provider": "claude-code",
+  "agentPreferences": {
+    "claude-code": {
+      "lead": {
+        "model": "sonnet",
+        "reasoningEffort": "medium"
+      },
+      "explorer": {
+        "model": "sonnet",
+        "reasoningEffort": "medium"
+      },
+      "consultant": {
+        "model": "inherit"
+      },
+      "builder": {
+        "model": "sonnet",
+        "reasoningEffort": "medium"
+      },
+      "reviewer": {
+        "model": "inherit"
+      }
+    }
   }
 }
