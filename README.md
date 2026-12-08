@@ -1,32 +1,37 @@
-# React + TypeScript + Vite
+# Coding Bootcamps ESPOL — MVP Avance 3
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Prototipo en el navegador con dos pantallas:
 
-Currently, two official plugins are available:
+- `/` — landing con los 3 programas. Cada tarjeta muestra el nombre oficial y el botón «Solicitar información», que abre `/solicitud?programa=<slug>` con el programa preseleccionado.
+- `/solicitud` — formulario de solicitud de información (nombre completo, correo electrónico, teléfono, programa de interés, mensaje opcional y consentimiento), con validación en español según `docs/specs/spec-formulario-solicitud-informacion.md`.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Alcance y límites
 
-## React Compiler
+Es una prueba de interfaz, no un producto completo:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- No hay API, base de datos ni envío de correos: al enviar datos válidos solo se muestra, en la misma página, la confirmación de prueba (visible 2 segundos) y se limpia el formulario. Nada se envía ni se guarda.
+- No se usan `localStorage`, `sessionStorage`, cookies ni IndexedDB. Los datos personales nunca van en la URL.
+- No hay pantalla de ventas.
+- El texto «Política de Privacidad» del consentimiento es texto plano: aún no existe un destino al que enlazar (pendiente).
+- La landing no muestra descripciones, duración, precios, fechas ni promesas de empleabilidad, porque esos datos no están publicados.
 
-## Expanding the Oxlint configuration
+## Comandos
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+pnpm install
+pnpm dev      # servidor de desarrollo
+pnpm build    # tsc -b + vite build
+pnpm lint     # oxlint
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Demo
+
+1. Abrir `/` y pulsar «Solicitar información» en una tarjeta: el formulario abre con ese programa elegido (también al recargar).
+2. Abrir `/solicitud` directo (o con un `?programa=` desconocido): el selector queda vacío.
+3. Enviar vacío: aparecen todos los errores y el foco va al primer campo inválido.
+4. Probar `a@b` como correo, 8 u 11 dígitos como teléfono, mensajes de 9 o 501 caracteres y la casilla sin marcar: se rechazan.
+5. Completar datos válidos y marcar el consentimiento: aparece la confirmación y el formulario se limpia.
+
+## Dependencias agregadas
+
+`react-router`, `@mantine/core`, `@mantine/hooks`, `@mantine/form`, `zod`; en desarrollo `postcss`, `postcss-preset-mantine`, `postcss-simple-vars`.
